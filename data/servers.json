@@ -1,0 +1,77 @@
+{
+    "DC01": {
+        "name": "DC01",
+        "ip": "192.168.1.10",
+        "os": "Windows"
+    },
+    "FILE01": {
+        "name": "FILE01",
+        "ip": "192.168.1.11",
+        "os": "Windows"
+    },
+    "WEB01": {
+        "name": "WEB01",
+        "ip": "192.168.1.20",
+        "os": "Ubuntu"
+    },
+    "WEB02": {
+        "name": "WEB02",
+        "ip": "192.168.1.21",
+        "os": "Ubuntu"
+    },
+    "DB01": {
+        "name": "DB01",
+        "ip": "192.168.1.30",
+        "os": "Debian"
+    },
+    "DB02": {
+        "name": "DB02",
+        "ip": "192.168.1.31",
+        "os": "Debian"
+    },
+    "MAIL01": {
+        "name": "MAIL01",
+        "ip": "192.168.1.40",
+        "os": "Ubuntu"
+    },
+    "BACKUP01": {
+        "name": "BACKUP01",
+        "ip": "192.168.1.50",
+        "os": "Windows"
+    },
+    "MONITOR01": {
+        "name": "MONITOR01",
+        "ip": "192.168.1.60",
+        "os": "Ubuntu"
+    },
+    "VPN01": {
+        "name": "VPN01",
+        "ip": "192.168.1.70",
+        "os": "Debian"
+    },
+    "PROXY01": {
+        "name": "PROXY01",
+        "ip": "192.168.1.80",
+        "os": "Ubuntu"
+    },
+    "NAS01": {
+        "name": "NAS01",
+        "ip": "192.168.1.90",
+        "os": "Windows"
+    },
+    "TEST01": {
+        "name": "TEST01",
+        "ip": "10.0.0.10",
+        "os": "Ubuntu"
+    },
+    "TEST02": {
+        "name": "TEST02",
+        "ip": "10.0.0.11",
+        "os": "Debian"
+    },
+    "DEV01": {
+        "name": "DEV01",
+        "ip": "10.0.1.10",
+        "os": "Ubuntu"
+    }
+}
